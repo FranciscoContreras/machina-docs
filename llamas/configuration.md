@@ -10,12 +10,21 @@ A commented `config.yml` is generated on first run and works at its defaults. Ap
 
 | Key | Default | What it does |
 | --- | --- | --- |
-| `storage-run.return-seconds` | `150` | How long a dispatched caravan is away (~2.5 min). |
+| `storage-run.return-min-seconds` | `10` | Return time when your nearest depot is close. |
+| `storage-run.return-max-seconds` | `90` | Return time (the cap) when the depot is far. |
+| `storage-run.return-near-distance` | `24` | At/under this distance the run takes the minimum time. |
+| `storage-run.return-far-distance` | `256` | At/over this distance the run takes the maximum; linear between the two. |
 | `storage-run.stuck-timeout-seconds` | `15` | If a courier can't get clear, it vanishes anyway after this. |
 | `storage-run.depart-min-distance` | `8` | Blocks a llama must visibly walk away before it may slip out of sight. |
 | `out-of-view.near` | `8` | Within this range a llama is always considered visible. |
 | `out-of-view.far` | `32` | Beyond this it's always considered gone. |
 | `out-of-view.fov-degrees` | `70` | Half-angle of your forward view cone (behind it = not seen). |
+
+## Saddlebags — `storage`
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `storage.pages` | `6` | 15-slot pages per pack-llama (6 × 15 = 90 slots). Set `1` for vanilla — no extra pages. |
 
 ## The follow feel — `steering`
 
@@ -51,8 +60,8 @@ See [Guardians](guardians.md) for the full table (`radius`, `spit-damage`, `slow
 
 Players use the Drover's Stick and Khipu — but a `/caravan` command exists as an admin/fallback:
 
-`/caravan <follow | stay | guard | store | home | status | give | reload>` · `reload` and `give` need `llamas.admin`.
+`/caravan <follow | stay | guard | store | home | status | give | reload>` · `reload` and `give` need `caravans.admin`.
 
 ---
 
-_Llamas is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._
+_Caravans is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._

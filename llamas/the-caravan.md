@@ -35,4 +35,4 @@ All of it is tunable — see [Configuration](configuration.md), and apply change
 
 ---
 
-_Llamas is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._
+_Caravans is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._

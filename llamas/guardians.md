@@ -31,4 +31,4 @@ The detection radius, spit damage, Slowness duration, cooldown, and knockback ar
 
 ---
 
-_Llamas is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._
+_Caravans is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._
