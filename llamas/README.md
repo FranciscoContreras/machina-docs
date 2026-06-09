@@ -1,0 +1,32 @@
+---
+description: >-
+  Andean-inspired llama utility — smooth caravans, a clever out-of-sight storage
+  run, and guardian llamas, all driven in-world with two crafted tools.
+---
+
+# Llamas
+
+**Give your pack-llamas real purpose.** Llamas turns tamed chest-llamas into a working caravan — one that follows you in a tidy line, runs your overflow back to storage while you keep exploring, and stands guard over a spot.
+
+It's built on a **custom movement system** that replaces Minecraft's native pathfinder: vanilla AI goals are stripped and each llama is driven by a verified arrival-steering loop, so caravans flow instead of snagging and stop-starting. And it's all controlled **in-world** — two crafted tools, no command list to memorize.
+
+{% hint style="info" %}
+New here? Start with [**Getting started**](getting-started.md) to craft the two tools and form your first caravan.
+{% endhint %}
+
+## Features
+
+* **Caravan follow** — your chest-llamas trail you in an evenly-spaced line. An elastic-band follow keeps them close without conga pile-ups, rubberbands them to catch up when you sprint, and quietly teleports a straggler only when it's truly out of reach.
+* **Storage runs** — when your packs fill up, send half the caravan off: they walk out of sight, deposit cargo into the depots you've recorded, and wander back a few minutes later, empty. A _diegetic_ courier run — no teleport menu — so you keep moving without backtracking.
+* **Guardian llamas** — set a llama to guard a spot and it spits at hostiles in range (damage + Slowness + knockback).
+* **Smooth & believable** — llamas swim with their heads clear, route around lava and cliffs, climb small steps, and trace around obstacles instead of circling.
+* **Two tools, no commands** — the **Drover's Stick** herds the caravan; the **Khipu** keeps your depots and dispatches runs. Built from plain vanilla items, so ordinary sticks and leads stay vanilla.
+
+## Compatibility
+
+* **Minecraft 1.21.11+** · Paper / Purpur
+* **Server-side only** — nothing for players to install.
+
+---
+
+_Llamas is built by [**Machina**](https://wearemachina.com) — custom Minecraft plugins and more at [wearemachina.com](https://wearemachina.com)._

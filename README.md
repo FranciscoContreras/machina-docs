@@ -9,6 +9,7 @@ Built and maintained by [**Machina**](https://wearemachina.com). For everything 
 | Plugin | What it does |
 | --- | --- |
 | [**Work Orders**](./workorders/) | Put your copper golems to work — couriers, stokers, restockers, janitors, sorters, and farmhands. |
+| [**Llamas**](./llamas/) | Working pack-llama caravans — smooth following, out-of-sight storage runs, and guardian llamas. |
 
 _More plugins coming to these docs soon._
 
