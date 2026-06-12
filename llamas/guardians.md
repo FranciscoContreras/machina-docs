@@ -17,6 +17,12 @@ Put a **red carpet** in the llama's decoration slot (open the llama and place it
 
 A guardian watches a radius around its post. When a hostile comes into range it **spits** — dealing damage, applying **Slowness**, and knocking the target back — then waits out a short cooldown before spitting again.
 
+## Wolf protectors
+
+A guardian llama holds a spot; a **wolf protector** travels with you. Hold the **Drover's Stick** and **right-click your own tamed wolf** to set it as a caravan protector — it then proactively goes after hostiles near the caravan instead of only reacting when you're hit. **Right-click it again** to stand it down.
+
+The wolf keeps all its normal behaviour — it still follows you and fights as a vanilla wolf does; we just hand it a target on a short interval. The reach is `protector.radius` (default 16) in [Configuration](configuration.md).
+
 ## Tuning
 
 The detection radius, spit damage, Slowness duration, cooldown, and knockback are all configurable under `guard` in [Configuration](configuration.md).

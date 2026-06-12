@@ -10,10 +10,21 @@ The **Drover's Stick** is how you herd. Every gesture is a flick of the wrist �
 
 | Gesture | What it does |
 | --- | --- |
-| **Right-click a llama** | Recruit it into your caravan |
+| **Right-click a llama, donkey, or mule** | Recruit it into your caravan |
 | **Right-click a caravan member** | Send that one off (drop it from the caravan) |
+| **Right-click a camel** | Appoint it as the caravan's lead — see [The lead camel](the-lead-camel.md) |
+| **Right-click your tamed wolf** | Set it to protect the caravan — see [Guardians](guardians.md) |
 | **Right-click the air** | Whistle — call stragglers to heel |
 | **Sneak + right-click the air** | Halt the whole caravan (and stand down guardians) |
+
+## What can join
+
+Any **chest-carrying pack animal you own** marches in the line:
+
+* **Llamas** are the upgradeable haulers — paged [saddlebags](saddlebags.md) and strength leveling.
+* **Donkeys & mules** ride along as plain **vanilla** extra haulers — their native 15-slot chest, nothing layered on. Give them a chest and they carry; that's it.
+
+Want the caravan to follow a mount instead of you? Appoint a [**lead camel**](the-lead-camel.md).
 
 ## How following feels
 

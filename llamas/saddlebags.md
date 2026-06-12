@@ -10,10 +10,23 @@ A vanilla llama is capped at **15 storage slots** (a strength-5 llama; most wild
 
 * The **active page is the llama's real native inventory** — the normal screen you open by right-clicking it. It looks and behaves exactly like vanilla.
 * The other pages are stashed on the llama itself. **Flipping** swaps the page you're looking at out to the stash and the next one in.
-* Every pack-llama is set to **strength 5**, so each page is a full **15-slot** grid. By default there are **6 pages = 90 slots** per llama (configurable).
+* Pages are a **full 15-slot grid** and unlock once a llama reaches **strength 5**. By default there are **6 pages = 90 slots** per maxed llama (configurable).
 
 {% hint style="info" %}
 There's no custom menu and no resource pack — every page is the genuine vanilla llama inventory. The extra capacity rides along on the llama and is saved with it.
+{% endhint %}
+
+## Earning the slots
+
+A pack-llama **keeps the strength it naturally rolled** when you give it a chest — Caravans doesn't force it. From there it slowly earns its way up to **strength 5** (the full 15-slot grid, where saddlebag pages unlock) as its owner **plays**:
+
+* A lucky **natural 5** is already maxed — full slots from day one.
+* A weaker roll **earns the rest** over time, +3 slots each strength level.
+
+It's all computed quietly in the background from your playtime — there's no bar to watch and no extra load on the server; a llama just catches up the moment you open or Khipu-tap it. A small puff and a chime mark a freshly-opened column. While it's still growing, the Khipu shows `strength x/5 · N slots`. The pace is `progression.minutes-per-level` (default 60; `0` turns leveling off).
+
+{% hint style="info" %}
+**Donkeys and mules** can join the caravan too, but they stay plain vanilla — their native 15-slot chest, no saddlebag pages and no leveling. Llamas are the upgradeable pack animal.
 {% endhint %}
 
 ## Working the saddlebags — the Khipu
@@ -27,14 +40,15 @@ To browse: sneak-tap to flip to the page you want, then right-click the llama wi
 
 ## With the rest of the caravan
 
-* **Recruiting** a llama with the Drover's Stick (or working it with the Khipu) makes it a full strength-5 pack-llama automatically — no breeding for strength required.
+* **Recruiting or Khipu-tapping** a llama catches its strength up to what you've earned so far (see [Earning the slots](#earning-the-slots)) before the screen opens — so it's always the right size.
 * A **storage run** carries a courier's **whole** load — every page, not just the one on screen — so nothing is left behind when it slips away to deposit.
 
 ## Tuning
 
 | Key | Default | What it does |
 | --- | --- | --- |
-| `storage.pages` | `6` | 15-slot pages per llama (6 × 15 = 90 slots). Set `1` for vanilla — no extra pages. |
+| `storage.pages` | `6` | 15-slot pages per maxed llama (6 × 15 = 90 slots). Set `1` for vanilla — no extra pages. |
+| `progression.minutes-per-level` | `60` | Minutes of playtime to earn one strength level (+3 slots). `0` turns leveling off. |
 
 Apply changes live with `/caravan reload`.
 

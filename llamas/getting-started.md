@@ -36,18 +36,19 @@ Both are built from ordinary items and quietly tagged, so a normal stick or lead
 
 ## Form your first caravan
 
-1. Hold the **Drover's Stick** and **right-click each of your chest-llamas** — they fall in behind you.
+1. Hold the **Drover's Stick** and **right-click each of your chest-llamas** — they fall in behind you. **Donkeys and mules** join the same way, as plain vanilla haulers.
 2. **Walk.** They trail you in an evenly-spaced line. Sprint off and they rubberband to catch up.
 3. **Right-click the air** to whistle stragglers in; **sneak + right-click the air** to halt the caravan.
 
-Recruiting also makes each pack-llama **strength 5** — a full 15-slot grid — so you don't have to breed for it.
+A recruited llama keeps the **strength it naturally rolled** and earns its way up to the full 15-slot grid as you play — see [Earning the slots](saddlebags.md#earning-the-slots).
 
 That's the whole loop. From here:
 
-* [**The caravan**](the-caravan.md) — how follow, whistle, and halt feel, and the movement under the hood.
-* [**Saddlebags**](saddlebags.md) — carry far more than 15 with paged storage.
+* [**The caravan**](the-caravan.md) — who can join, how follow/whistle/halt feel, and the movement under the hood.
+* [**Saddlebags**](saddlebags.md) — carry far more than 15 with paged storage, earned as you play.
 * [**Storage runs**](storage-runs.md) — record depots with the Khipu and send your overflow home.
-* [**Guardians**](guardians.md) — post a llama to spit at hostiles.
+* [**The lead camel**](the-lead-camel.md) — appoint a camel to lead the caravan and speed your runs.
+* [**Guardians**](guardians.md) — post a llama to spit at hostiles, or set a wolf to protect the caravan.
 
 ---
 

@@ -20,11 +20,21 @@ A commented `config.yml` is generated on first run and works at its defaults. Ap
 | `out-of-view.far` | `32` | Beyond this it's always considered gone. |
 | `out-of-view.fov-degrees` | `70` | Half-angle of your forward view cone (behind it = not seen). |
 
-## Saddlebags — `storage`
+### Automatic runs — `storage-run.auto`
 
 | Key | Default | What it does |
 | --- | --- | --- |
-| `storage.pages` | `6` | 15-slot pages per pack-llama (6 × 15 = 90 slots). Set `1` for vanilla — no extra pages. |
+| `enabled` | `true` | Let a full following caravan dispatch its own run. |
+| `threshold-percent` | `80` | Send a run once this % of the caravan's storage slots are used. |
+| `cooldown-seconds` | `60` | Minimum gap between auto-runs for a player. |
+| `full-backoff-seconds` | `300` | Longer wait after a run came back with leftovers (depots were full). |
+
+## Saddlebags & leveling — `storage` & `progression`
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `storage.pages` | `6` | 15-slot pages per maxed llama (6 × 15 = 90 slots). Set `1` for vanilla — no extra pages. |
+| `progression.minutes-per-level` | `60` | Minutes of playtime to earn one strength level (+3 slots), up to 5. `0` turns leveling off. |
 
 ## The follow feel — `steering`
 
@@ -52,9 +62,20 @@ The same section holds the swim controller (`water-*`), hazard look-ahead (`haza
 | `look-range` | `6` | Max distance to a container you're recording as a depot. |
 | `follow-spacing` | `2.5` | Blocks between llamas in the line. |
 
-## Guardians — `guard`
+## The lead camel — `quartermaster`
 
-See [Guardians](guardians.md) for the full table (`radius`, `spit-damage`, `slow-seconds`, `cooldown-seconds`, `knockback`).
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Turn the camel quartermaster role on or off. |
+| `minutes-per-tier` | `90` | Minutes of playtime to earn one quartermaster tier. `0` turns it off. |
+| `max-tier` | `5` | The tier ceiling. |
+| `run-speedup-per-tier` | `8` | % faster storage-run return per tier (tier 5 × 8% = 40% off). |
+
+See [The lead camel](the-lead-camel.md).
+
+## Guardians & protectors — `guard` & `protector`
+
+See [Guardians](guardians.md) for the guardian-llama table (`guard.radius`, `spit-damage`, `slow-seconds`, `cooldown-seconds`, `knockback`). The wolf protector's reach is `protector.radius` (default `16`).
 
 ## Admin commands
 
